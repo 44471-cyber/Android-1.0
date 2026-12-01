@@ -5,7 +5,7 @@ function updateTime() {
     const date = new Date();
     const hour = date.getHours() % 12 || 12;
     const min = String(date.getMinutes()).padStart(2, "0");
-    const suffix = hour > 12 ? "AM" : "PM";
+    const suffix = hour > 12 ? "PM" : "AM";
 
     time.forEach(element => {
         element.innerHTML = `${hour}:${min} ${suffix}`;
