@@ -8,6 +8,7 @@ body {
     background-repeat: no-repeat;
     background-size: 100% 100%;
 }
+
 .apps {
     display: flex;
     align-items: center;
@@ -16,6 +17,7 @@ body {
     bottom: 30px;
     left: 30px;
 }
+
 .apps p {
     background-color: rgb(50, 50, 50);
     border-radius: 10px;
@@ -24,6 +26,7 @@ body {
     padding: 0 5px;
     text-shadow: 1px 1px black;
 }
+
 .apps img:active {
     background-color: rgb(255, 140, 0);
     border-radius: 10px;
