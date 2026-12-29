@@ -20,6 +20,4 @@ if ("getBattery" in navigator) {
         battery.addEventListener("levelchange", updateBatteryStatus);
         battery.addEventListener("chargingchange", updateBatteryStatus);
     });
-} else {
-    console.warn("Battery Status API is not supported on this browser.");
-}
+} else console.warn("Battery Status API is not supported on this browser.");
