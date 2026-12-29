@@ -16,7 +16,7 @@ a {
     position: fixed;
     gap: 5px;
     top: 48px;
-    left: 5px;
+    width: 100%;
 }
 
 .tabs nav {
@@ -33,3 +33,36 @@ a {
 }
 
 .tabs #current a { color: gray; }
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+input {
+    outline: none;
+    padding: 10px;
+    font-size: 1.5rem;
+}
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 25px;
+    gap: 10px;
+}
+
+button {
+    border-radius: 100%;
+    cursor: pointer;
+    padding: 20px 30px;
+    background: linear-gradient(rgb(65, 65, 65), rgb(40, 40, 40), rgb(65, 65, 65));
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    border: 1px solid black;
+}
